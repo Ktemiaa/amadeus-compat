@@ -19,7 +19,7 @@ Amadeus pricing confirmed a fare it could then ticket. Ktemia details re-reads o
 - `segmentFares`: the cabin on each segment, plus Wi-Fi, power, seat and food where the airline publishes them;
 - `providerUrl`: a link that opens that seller's booking page for the fare, valid for 1 hour.
 
-It is **not a guaranteed fare**. The seller confirms the final price on its own site, and it can move between your call and the traveller's click. Say so in your UI.
+It is a fresh price check, not a fare lock. The seller confirms the final price on its own site, and it can move between your call and the traveller's click, as it could with Amadeus between pricing and order creation. Say so in your UI.
 
 ### Before
 

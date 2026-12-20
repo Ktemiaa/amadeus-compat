@@ -15,7 +15,7 @@ Not affiliated with, endorsed by, or sponsored by Amadeus IT Group SA. "Amadeus"
 | Flight Offers Search (GET and POST) | Works | [`POST /flights/search`](https://www.ktemia.com/docs/api/flights/search/) + [`GET /flights/results`](https://www.ktemia.com/docs/api/flights/results/) |
 | Airport & City Search | Works | [`GET /flights/airports`](https://www.ktemia.com/docs/api/flights/airports/) |
 | Airline Code Lookup | Works | [`GET /flights/airlines`](https://www.ktemia.com/docs/api/flights/airlines/) |
-| Flight Offers Price | Partly: current live price, never a guaranteed fare | [`GET /flights/details`](https://www.ktemia.com/docs/api/flights/details/) |
+| Flight Offers Price | Works: re-checks the live price from every seller, with bag fees and a booking link; the seller confirms the final price at checkout | [`GET /flights/details`](https://www.ktemia.com/docs/api/flights/details/) |
 | Hotel List (by city) and Hotel Search (offers) | Works | [`GET /hotels/locations`](https://www.ktemia.com/docs/api/hotels/locations/), [`POST /hotels/search`](https://www.ktemia.com/docs/api/hotels/search/), [`GET /hotels/price`](https://www.ktemia.com/docs/api/hotels/price/) |
 | Flight Cheapest Date Search, Flight Inspiration Search | Later, if users ask | needs several searches per call |
 | Flight Create Orders, Flight Order Management, Hotel Booking | **Not supported: hands off to the seller** | every offer carries the seller's own booking link |

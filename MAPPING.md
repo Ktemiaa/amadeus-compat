@@ -112,8 +112,7 @@ offers would cost 14 requests (14% of a free month). The library:
 
 ## Flight Offers Price (`POST /v1/shopping/flight-offers/pricing`): partly
 
-Re-reads one offer with Ktemia `/flights/details` (1 request). It returns the **current live price**,
-not a guaranteed fare. Each call logs this, and the docstring says it too.
+Re-reads one offer with Ktemia `/flights/details` (1 request). It returns the **current live price from every seller**: a fresh price check, not a fare lock; the seller confirms the final price at checkout. Each call logs this, and the docstring says it too.
 
 | Amadeus field | Source | Status |
 |---|---|---|
