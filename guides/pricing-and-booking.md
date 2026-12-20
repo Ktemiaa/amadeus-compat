@@ -1,6 +1,6 @@
 # Amadeus Flight Offers Price and booking → live prices and the seller handoff
 
-*Part of [amadeus-compat](../README.md). Every field: [MAPPING.md](../MAPPING.md#flight-offers-price-post-v1shoppingflight-offerspricing-partly).*
+*Part of [amadeus-compat](../README.md). Every field: [MAPPING.md](../MAPPING.md#flight-offers-price-post-v1shoppingflight-offerspricing).*
 
 Amadeus split the flow into search → price → book. Ktemia keeps the first two and hands the third to the seller.
 
