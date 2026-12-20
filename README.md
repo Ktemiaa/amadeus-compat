@@ -95,7 +95,33 @@ Once the library ships, the diff shrinks to the import and the key:
 
 - AI agents: the [Ktemia MCP server](https://www.ktemia.com/docs/mcp/) for Claude, Cursor and Codex, and [LangChain](https://www.ktemia.com/docs/langchain/) and [Vercel AI SDK](https://www.ktemia.com/docs/vercel-ai-sdk/) tools.
 - Every endpoint as [OpenAPI 3.1](https://www.ktemia.com/openapi.json).
-- Further reading: [flight search API](https://www.ktemia.com/blog/flight-search-api/), [hotel price API](https://www.ktemia.com/blog/hotel-price-api/), [Amadeus API vs Skyscanner API](https://www.ktemia.com/blog/amadeus-api-vs-skyscanner-api/), [best travel APIs in 2026](https://www.ktemia.com/blog/best-travel-api/), [travel API pricing compared](https://www.ktemia.com/blog/travel-api-pricing/).
+
+## Further reading
+
+Choosing an Amadeus alternative:
+
+- [Amadeus API vs Skyscanner API for flight search](https://www.ktemia.com/blog/amadeus-api-vs-skyscanner-api/): what closed in July 2026 and which doors are still open
+- [Best travel API in 2026](https://www.ktemia.com/blog/best-travel-api/): Amadeus, Skyscanner, Kiwi, Booking.com, Expedia, Sabre and Ktemia compared by who gives you a key
+- [Travel API pricing in 2026](https://www.ktemia.com/blog/travel-api-pricing/): the real cost per 1,000 searches
+- [GDS vs booking engine vs a search API](https://www.ktemia.com/blog/search-api-vs-gds-booking-engine/): why Amadeus could book and a search API does not
+
+Flights:
+
+- [Flight search API](https://www.ktemia.com/blog/flight-search-api/): compare fares for a route, with a dated live response
+- [Flight aggregator API](https://www.ktemia.com/blog/flight-aggregator-api/): search multiple airlines and booking sites in one call
+- [Flight price comparison across 57 sites](https://www.ktemia.com/blog/flight-price-spread/): 1,703 flights, and how far apart sellers price the same seat
+- [Google Flights API](https://www.ktemia.com/blog/google-flights-api/), [KAYAK API](https://www.ktemia.com/blog/kayak-api/) and [Kiwi Tequila API](https://www.ktemia.com/blog/kiwi-tequila-api/): what each offers developers in 2026
+
+Hotels:
+
+- [Hotel price API](https://www.ktemia.com/blog/hotel-price-api/): every booking site's price in one call
+- [Hotel price drop alerts](https://www.ktemia.com/blog/hotel-price-drop-alerts/): track one stay over time
+- [Google Hotels API](https://www.ktemia.com/blog/google-hotels-api/) and [Booking.com API](https://www.ktemia.com/blog/booking-com-api/): what you can and cannot call
+
+AI travel agents:
+
+- [Travel MCP server](https://www.ktemia.com/blog/travel-mcp-server/) and [flights MCP for Cursor and Claude](https://www.ktemia.com/blog/flights-mcp/)
+- [How AI finds flight, hotel and car deals](https://www.ktemia.com/blog/ai-travel-deal-finder/)
 
 ## Contributing
 
