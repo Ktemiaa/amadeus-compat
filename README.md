@@ -19,9 +19,11 @@ Not affiliated with, endorsed by, or sponsored by Amadeus IT Group SA. "Amadeus"
 | Hotel List (by city) and Hotel Search (offers) | Works | [`GET /hotels/locations`](https://www.ktemia.com/docs/api/hotels/locations/), [`POST /hotels/search`](https://www.ktemia.com/docs/api/hotels/search/), [`GET /hotels/price`](https://www.ktemia.com/docs/api/hotels/price/) |
 | Flight Cheapest Date Search, Flight Inspiration Search | Later, if users ask | needs several searches per call |
 | Flight Create Orders, Flight Order Management, Hotel Booking | **Not supported: hands off to the seller** | every offer carries the seller's own booking link |
-| Trip Parser, Points of Interest, Tours and Activities, Transfers, analytics | Not supported | |
+| Transfer Search and Booking | Not supported | Ktemia has no chauffeur or shuttle search; for self-drive see car rentals below |
+| Trip Parser, Points of Interest, Tours and Activities, analytics | Not supported | |
+| *Car rentals (Amadeus Self-Service never had these)* | **Works** | [`GET /cars/locations`](https://www.ktemia.com/docs/api/cars/locations/), [`POST /cars/search`](https://www.ktemia.com/docs/api/cars/search/), [`GET /cars/details`](https://www.ktemia.com/docs/api/cars/details/) |
 
-Ktemia is a search and compare API, not a GDS. It returns live prices from 100+ airlines and booking sites, each with a link to book on the seller's own site. It never issues a ticket, takes payment, or creates a PNR. Why that matters: [GDS vs booking engine vs a search API](https://www.ktemia.com/blog/search-api-vs-gds-booking-engine/).
+Ktemia is a search and compare API, not a GDS. It returns live prices for flights, hotels and rental cars from 100+ airlines, booking sites and rental companies, each with a link to book on the seller's own site. It never issues a ticket, takes payment, or creates a PNR. Why that matters: [GDS vs booking engine vs a search API](https://www.ktemia.com/blog/search-api-vs-gds-booking-engine/).
 
 ## Quickstart (2 minutes)
 
@@ -78,6 +80,7 @@ Once the library ships, the diff shrinks to the import and the key:
 - [Airport & City Search and Airline Code Lookup → Ktemia lookups](guides/airport-and-airline-lookup.md)
 - [Hotel List and Hotel Search → Ktemia hotel search API](guides/hotel-search.md)
 - [Flight Offers Price and booking → live prices and seller handoff](guides/pricing-and-booking.md)
+- [Car rentals: the API Amadeus Self-Service never had](guides/car-rentals.md)
 - [MAPPING.md](MAPPING.md): every Amadeus field, what fills it, and what is left out
 
 ## Examples
@@ -89,6 +92,7 @@ Once the library ships, the diff shrinks to the import and the key:
 | [airport_city_search.py](examples/airport_city_search.py) | `reference_data.locations.get` | 1 |
 | [airline_code_lookup.py](examples/airline_code_lookup.py) | `reference_data.airlines.get` | 1 per code |
 | [hotel_search.py](examples/hotel_search.py) | `locations.hotels.by_city.get` + `shopping.hotel_offers_search.get` | 3 |
+| [car_rental_search.py](examples/car_rental_search.py) | (no Amadeus equivalent) | 3 |
 | [key_status.py](examples/key_status.py) | (no Amadeus equivalent) | 0 |
 
 ## Other ways in
@@ -117,6 +121,12 @@ Hotels:
 - [Hotel price API](https://www.ktemia.com/blog/hotel-price-api/): every booking site's price in one call
 - [Hotel price drop alerts](https://www.ktemia.com/blog/hotel-price-drop-alerts/): track one stay over time
 - [Google Hotels API](https://www.ktemia.com/blog/google-hotels-api/) and [Booking.com API](https://www.ktemia.com/blog/booking-com-api/): what you can and cannot call
+
+Car rentals:
+
+- [Car rental API and car hire API](https://www.ktemia.com/blog/car-rental-api/): compare vehicles, rental companies and booking sites
+- [Car rental aggregator API](https://www.ktemia.com/blog/car-rental-aggregator-api/): many providers, one call
+- [How to compare car rental deals across providers](https://www.ktemia.com/blog/compare-car-rental-deals/)
 
 AI travel agents:
 
